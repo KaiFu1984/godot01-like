@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3 uid="uid://ciicafu5vn8im"]
+
+[sub_resource type="GDScript" id="GDScript_bdm2l"]
+script/source = "extends Button
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	text = \"CLICK ME\"
+	connect(\"button_down\", _on_button_pressed)
+	
+func _on_button_pressed():
+	print(\"PRREEEEEESSED\")
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+"
+
+[node name="control_test" type="Node3D"]
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Control"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "Hi"
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 25.0
+offset_right = 76.0
+offset_bottom = 56.0
+text = "CLICK"
+script = SubResource("GDScript_bdm2l")

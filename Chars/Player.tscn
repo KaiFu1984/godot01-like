@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3 uid="uid://242gd42ybme4"]
+
+[ext_resource type="Script" uid="uid://bwa7nkwslgcao" path="res://Chars/player.gd" id="1_6tpvx"]
+[ext_resource type="Script" uid="uid://cirjnfjr6olm5" path="res://Chars/player_control.gd" id="1_s4adt"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_6tpvx"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_3sqm7"]
+
+[node name="Player" type="Node3D"]
+script = ExtResource("1_6tpvx")
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="."]
+script = ExtResource("1_s4adt")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D"]
+shape = SubResource("SphereShape3D_6tpvx")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D"]
+mesh = SubResource("SphereMesh_3sqm7")
+
+[node name="Camera3D" type="Camera3D" parent="CharacterBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.642661, 3.105424)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="CharacterBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7151685, 0.1915009, 0)

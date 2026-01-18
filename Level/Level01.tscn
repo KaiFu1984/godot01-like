@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=3 uid="uid://bdlwdytdqmcgj"]
+
+[ext_resource type="PackedScene" uid="uid://242gd42ybme4" path="res://Chars/Player.tscn" id="1_kplf0"]
+[ext_resource type="PackedScene" uid="uid://bdjdt7t50qdsl" path="res://Assets/Box.tscn" id="2_y3mf7"]
+[ext_resource type="PackedScene" uid="uid://dbqsjseesec0h" path="res://Assets/Floor01.tscn" id="3_mqai6"]
+[ext_resource type="PackedScene" uid="uid://eubq01eof6qd" path="res://UI/PlayerUI.tscn" id="4_y3mf7"]
+
+[node name="Level01" type="Node3D"]
+
+[node name="Player" parent="." instance=ExtResource("1_kplf0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6959922, 0)
+
+[node name="Box" parent="." instance=ExtResource("2_y3mf7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5291758, 6.8390827, 0)
+
+[node name="Floor01" parent="." instance=ExtResource("3_mqai6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5291758, 0.7934737, 0)
+
+[node name="PlayerUI" parent="." instance=ExtResource("4_y3mf7")]
